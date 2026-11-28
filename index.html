@@ -349,38 +349,31 @@
     </main>
 
     <footer>
-        <div class="shell"><span>DNZY Ailesi · Haftalık ödül sonuçları</span><span>Son güncelleme: <strong id="last-updated-text">27.11.2026 13:37</strong></span></div>
+        <div class="shell"><span>DNZY Ailesi · Haftalık ödül sonuçları</span><span>Son güncelleme: <strong id="last-updated-text">29.11.2026 00:39</strong></span></div>
     </footer>
 
-    <span id="last-updated-topbar" hidden>27.11.2026 13:37</span>
+    <span id="last-updated-topbar" hidden>29.11.2026 00:39</span>
     <script>
         const rewardWinners = [
-  { id: "565995", name: "ENZO ALVAREZZ", amount: "3,5 Milyon", playtime: "151.09", bonus: true },
-  { id: "559331", name: "TIGI BARBARO", amount: "2 Milyon", playtime: "146.33" },
-  { id: "546618", name: "UUR BARBARO", amount: "2 Milyon", playtime: "138.36" },
-  { id: "541429", name: "JEYS ALVAREZZ", amount: "2 Milyon", playtime: "107.09" },
-  { id: "571715", name: "GENERAL SAW", amount: "1,5 Milyon", playtime: "148.54" },
-  { id: "512826", name: "NURCAN HILL", amount: "1,5 Milyon", playtime: "84.46" },
-  { id: "460194", name: "SAKURA FOX", amount: "1,5 Milyon", playtime: "70.56" },
-  { id: "565195", name: "ARDA VEGAS", amount: "1 Milyon", playtime: "59.34" },
-  { id: "156755", name: "WETAR SUKTER", amount: "1 Milyon", playtime: "44.18" },
-  { id: "561846", name: "ZEUS DNZ", amount: "1 Milyon", playtime: "43.36" },
-  { id: "577565", name: "MERDO SAVAS", amount: "1 Milyon", playtime: "43.31" },
-  { id: "444626", name: "REBORT MIKAELSON", amount: "1 Milyon", playtime: "43.08" },
-  { id: "294322", name: "KUTAY ADIYAMAN", amount: "300 Bin", playtime: "63.28" },
-  { id: "569017", name: "EWOLIS VEGAS", amount: "300 Bin", playtime: "34.04" },
-  { id: "564146", name: "ALPARSLAN SARSLMZ", amount: "300 Bin", playtime: "33.47" },
-  { id: "588583", name: "PATRICKK JANE", amount: "300 Bin", playtime: "32.19" },
-  { id: "288021", name: "SALIH YILDIZZ", amount: "300 Bin", playtime: "32.15" },
-  { id: "591725", name: "TRICHURA TRICHURIS", amount: "300 Bin", playtime: "30.15" },
-  { id: "572985", name: "SAMET HILL", amount: "300 Bin", playtime: "25.55" },
-  { id: "444530", name: "CARL KAVILCI", amount: "300 Bin", playtime: "21.47" },
-  { id: "591904", name: "VURAL UCAR", amount: "300 Bin", playtime: "19.57" },
-  { id: "105998", name: "ONUR GUNAY", amount: "300 Bin", playtime: "19.17" },
-  { id: "586478", name: "FOREST SEZARRR", amount: "300 Bin", playtime: "18.50" },
-  { id: "588909", name: "MAMI FOX", amount: "300 Bin", playtime: "16.08" },
-  { id: "269266", name: "NURSENA KURTOGLU", amount: "300 Bin", playtime: "15.42" },
-  { id: "559923", name: "BARONES SUPERB", amount: "300 Bin", playtime: "15.40" },
+  { id: "559331", name: "TIGI BARBARO", amount: "3,5 Milyon", playtime: "152.16", bonus: true },
+  { id: "571715", name: "GENERAL SAW", amount: "2 Milyon", playtime: "144.12" },
+  { id: "546618", name: "UUR BARBARO", amount: "2 Milyon", playtime: "141.54" },
+  { id: "512826", name: "NURCAN HILL", amount: "1,5 Milyon", playtime: "93.54" },
+  { id: "592873", name: "MEMETO PINKMAN", amount: "1,5 Milyon", playtime: "91.19" },
+  { id: "565995", name: "ENZO ALVAREZZ", amount: "1,5 Milyon", playtime: "80.14" },
+  { id: "460194", name: "SAKURA FOX", amount: "1 Milyon", playtime: "56.42" },
+  { id: "591725", name: "TRICHURA TRICHURIS", amount: "1 Milyon", playtime: "38.31" },
+  { id: "444626", name: "REBORT MIKAELSON", amount: "1 Milyon", playtime: "37.03" },
+  { id: "586478", name: "FOREST SEZARRR", amount: "300 Bin", playtime: "31.29" },
+  { id: "572985", name: "SAMET HILL", amount: "300 Bin", playtime: "30.49" },
+  { id: "105998", name: "ONUR GUNAY", amount: "300 Bin", playtime: "30.29" },
+  { id: "559923", name: "BARONES SUPERB", amount: "300 Bin", playtime: "28.38" },
+  { id: "577565", name: "MERDO SAVAS", amount: "300 Bin", playtime: "21.05" },
+  { id: "294322", name: "KUTAY ADIYAMAN", amount: "300 Bin", playtime: "19.43" },
+  { id: "288021", name: "SALIH YILDIZZ", amount: "300 Bin", playtime: "19.19" },
+  { id: "593330", name: "ATAKAN DEMIRCI", amount: "300 Bin", playtime: "17.48" },
+  { id: "593233", name: "NICKOLAI DAMIENSKI", amount: "300 Bin", playtime: "17.07" },
+  { id: "539525", name: "TUNA SLOXY", amount: "300 Bin", playtime: "15.16" },
 ];
         const categoryDescriptions = {"3,5 Milyon": "En cok saat yapan 1 kisi", "2 Milyon": "100+ saat | 3 kisi", "1,5 Milyon": "50+ saat | 3 kisi", "1 Milyon": "35+ saat | 5 kisi", "300 Bin": "Saat sarti yok | Diger odulleri kazanamayan tum onayli link uyeleri"};
         const amounts = {"3,5 Milyon": 3500000, "2 Milyon": 2000000, "1,5 Milyon": 1500000, "1 Milyon": 1000000, "300 Bin": 300000};
